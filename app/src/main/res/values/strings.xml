@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusTomato</string>
+
+    <!-- Navigation -->
+    <string name="nav_timer">Minuteur</string>
+    <string name="nav_tasks">Tâches</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Réglages</string>
+
+    <!-- Phases & Minuteur -->
+    <string name="phase_work">Concentration</string>
+    <string name="phase_short_break">Pause courte</string>
+    <string name="phase_long_break">Pause longue</string>
+    <string name="phase_free_timer">Chrono libre</string>
+    <string name="mode_pomodoro">Pomodoro</string>
+    <string name="mode_free_timer">Chrono libre</string>
+    <string name="action_start">Démarrer</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Reprendre</string>
+    <string name="action_skip">Passer</string>
+    <string name="action_reset">Réinitialiser</string>
+    <string name="action_extend_5">+5 min</string>
+    <string name="action_finish_save">Terminer et enregistrer</string>
+    <string name="action_immersive_enter">Mode focus plein écran</string>
+    <string name="action_immersive_exit">Quitter le mode plein écran</string>
+    <string name="no_active_task">Aucune tâche sélectionnée</string>
+    <string name="select_task_prompt">Choisir une tâche</string>
+    <string name="clear_active_task">Dissocier la tâche</string>
+    <string name="cycles_progress_cd">Progression des cycles : %1$d sur %2$d</string>
+    <string name="daily_goal_pill">Objectif du jour · %1$d / %2$d min</string>
+    <string name="dial_gesture_hint">Tap : démarrer · Double-tap : focus · Glisser : passer</string>
+    <string name="preset_classic">Classique 25/5</string>
+    <string name="preset_deep">Deep Work 50/10</string>
+    <string name="preset_ultra">Ultra 90/15</string>
+    <string name="preset_sprint">Sprint 15/3</string>
+
+    <!-- Ambiance sonore -->
+    <string name="ambient_title">Ambiance sonore</string>
+    <string name="ambient_subtitle">Synthèse audio locale sans fichier ni réseau.</string>
+    <string name="ambient_none">Silence</string>
+    <string name="ambient_brown">Bruit brun</string>
+    <string name="ambient_rain">Pluie douce</string>
+    <string name="ambient_tick">Tic-tac 60 BPM</string>
+    <string name="ambient_volume_label">Volume (%1$d %%)</string>
+
+    <!-- Note post-session -->
+    <string name="post_session_title">Session terminée</string>
+    <string name="post_session_subtitle">Ajoutez une courte note ou un tag à cette session.</string>
+    <string name="post_session_note_hint">Note rapide (max 200 car.)</string>
+    <string name="post_session_tag_hint">Tag (ex : lecture, code, révision)</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_ignore">Ignorer</string>
+    <string name="chars_counter">%1$d / 200</string>
+
+    <!-- Notifications & Service -->
+    <string name="notif_channel_timer_name">Minuteur en cours</string>
+    <string name="notif_channel_timer_desc">Affiche le temps restant et les contrôles rapides en arrière-plan</string>
+    <string name="notif_channel_alert_name">Fin de phase</string>
+    <string name="notif_channel_alert_desc">Alerte sonore et vibration à la fin d\'une session ou d\'une pause</string>
+    <string name="notif_paused_label">En pause</string>
+    <string name="notif_free_timer_running">Chrono libre en cours</string>
+    <string name="notif_phase_finished_work">Session de concentration terminée</string>
+    <string name="notif_phase_finished_break">Pause terminée, prêt à reprendre</string>
+    <string name="notif_permission_rationale">Autorisez les notifications pour suivre le minuteur sur l\'écran verrouillé.</string>
+    <string name="notif_permission_allow">Autoriser</string>
+
+    <!-- Widget & Tuile & Raccourcis -->
+    <string name="widget_description">Temps restant et contrôle rapide du minuteur FocusTomato</string>
+    <string name="widget_idle_status">Prêt à démarrer</string>
+    <string name="tile_label">FocusTomato</string>
+    <string name="tile_subtitle_idle">Démarrer</string>
+    <string name="tile_subtitle_paused">En pause</string>
+    <string name="shortcut_start_25_short">Focus 25m</string>
+    <string name="shortcut_start_25_long">Démarrer 25 min</string>
+    <string name="shortcut_break_5_short">Pause 5m</string>
+    <string name="shortcut_break_5_long">Pause 5 min</string>
+    <string name="shortcut_open_stats_short">Stats</string>
+    <string name="shortcut_open_stats_long">Ouvrir les stats</string>
+
+    <!-- Tâches -->
+    <string name="tasks_title">Tâches</string>
+    <string name="tasks_add">Nouvelle tâche</string>
+    <string name="tasks_edit">Modifier la tâche</string>
+    <string name="tasks_search_hint">Rechercher une tâche ou un #tag…</string>
+    <string name="tasks_filter_all">Toutes</string>
+    <string name="tasks_empty">Aucune tâche pour le moment. Créez-en une pour lier vos sessions.</string>
+    <string name="tasks_filter_empty">Aucune tâche ne correspond à ce filtre.</string>
+    <string name="task_section_pinned">Épinglées</string>
+    <string name="task_section_overdue">En retard</string>
+    <string name="task_section_today">Aujourd\'hui</string>
+    <string name="task_section_upcoming">À venir</string>
+    <string name="task_section_no_date">Sans date</string>
+    <string name="task_section_completed">Terminées</string>
+    <string name="task_title_label">Titre de la tâche</string>
+    <string name="task_category_label">Catégorie</string>
+    <string name="task_priority_label">Priorité</string>
+    <string name="task_tags_label">Tags (séparés par des virgules)</string>
+    <string name="task_estimate_label">Pomodoros estimés</string>
+    <string name="task_due_date_label">Échéance</string>
+    <string name="task_due_none">Aucune date</string>
+    <string name="task_due_today">Aujourd\'hui</string>
+    <string name="task_due_tomorrow">Demain</string>
+    <string name="task_due_pick">Choisir une date</string>
+    <string name="task_recurrence_label">Récurrence</string>
+    <string name="task_subtasks_label">Sous-tâches</string>
+    <string name="task_subtask_add_hint">Ajouter une sous-tâche</string>
+    <string name="task_pin_limit_msg">Maximum 3 tâches épinglées.</string>
+    <string name="task_start_focus">Lancer le focus</string>
+    <string name="task_delete">Supprimer</string>
+    <string name="task_cancel">Annuler</string>
+    <string name="category_work">Travail</string>
+    <string name="category_study">Étude</string>
+    <string name="category_life">Vie</string>
+    <string name="category_sport">Sport</string>
+    <string name="category_leisure">Loisirs</string>
+    <string name="priority_low">Basse</string>
+    <string name="priority_medium">Moyenne</string>
+    <string name="priority_high">Haute</string>
+    <string name="recurrence_none">Aucune</string>
+    <string name="recurrence_daily">Quotidienne</string>
+    <string name="recurrence_weekly">Hebdomadaire</string>
+    <string name="recurrence_monthly">Mensuelle</string>
+
+    <!-- Statistiques & Sauvegarde -->
+    <string name="stats_title">Statistiques</string>
+    <string name="stats_period_today">Aujourd\'hui</string>
+    <string name="stats_period_week">Semaine</string>
+    <string name="stats_period_month">Mois</string>
+    <string name="stats_daily_goal_title">Objectif du jour</string>
+    <string name="stats_daily_goal_progress">%1$d / %2$d min</string>
+    <string name="stats_total_focus">Temps concentré</string>
+    <string name="stats_sessions_count">Sessions</string>
+    <string name="stats_streak">Série active</string>
+    <string name="stats_avg_session">Durée moy.</string>
+    <string name="stats_best_hour">Heure pic</string>
+    <string name="stats_streak_days">%1$d j</string>
+    <string name="stats_wow_delta">Vs sem. préc.</string>
+    <string name="stats_trend_7d">Tendance sur 7 jours</string>
+    <string name="stats_hourly_dist">Répartition horaire du mois</string>
+    <string name="stats_tag_breakdown">Répartition par tag</string>
+    <string name="stats_calendar_title">Calendrier mensuel</string>
+    <string name="stats_day_sessions_title">Sessions du %1$s</string>
+    <string name="stats_no_sessions">Aucune session enregistrée sur cette période.</string>
+    <string name="stats_export_csv">Exporter CSV</string>
+    <string name="stats_export_md">Exporter Markdown</string>
+    <string name="stats_backup_export">Sauvegarde JSON</string>
+    <string name="stats_backup_import">Restaurer JSON</string>
+    <string name="stats_export_success">Export enregistré avec succès.</string>
+    <string name="stats_export_error">Impossible d\'exporter le fichier.</string>
+    <string name="stats_import_success">Sauvegarde restaurée (%1$d éléments).</string>
+    <string name="stats_import_error">Fichier de sauvegarde invalide.</string>
+
+    <!-- Réglages -->
+    <string name="settings_title">Réglages</string>
+    <string name="settings_section_presets">Préréglages rapides</string>
+    <string name="settings_section_durations">Durées &amp; Cycles</string>
+    <string name="settings_work_duration">Concentration (%1$d min)</string>
+    <string name="settings_short_break_duration">Pause courte (%1$d min)</string>
+    <string name="settings_long_break_duration">Pause longue (%1$d min)</string>
+    <string name="settings_cycles_count">Cycles avant pause longue (%1$d)</string>
+    <string name="settings_daily_goal">Objectif quotidien (%1$d min)</string>
+    <string name="settings_long_break_enabled">Activer la pause longue</string>
+    <string name="settings_section_automation">Automatisation &amp; Écran</string>
+    <string name="settings_auto_start_break">Démarrer les pauses auto.</string>
+    <string name="settings_auto_start_work">Démarrer le focus auto.</string>
+    <string name="settings_keep_screen_on">Garder l\'écran allumé en focus</string>
+    <string name="settings_exact_alarm_warning">Alarmes exactes désactivées</string>
+    <string name="settings_exact_alarm_action">Autoriser pour éviter tout retard</string>
+    <string name="settings_section_feedback">Audio &amp; Haptique</string>
+    <string name="settings_sound_enabled">Son de fin de phase</string>
+    <string name="settings_vibration_enabled">Vibration de fin de phase</string>
+    <string name="settings_section_appearance">Apparence</string>
+    <string name="settings_theme_label">Thème</string>
+    <string name="theme_system">Système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="theme_paper">Papier</string>
+    <string name="settings_accent_label">Couleur d\'accent</string>
+    <string name="accent_terracotta">Terracotta</string>
+    <string name="accent_obsidian">Violet ardoise</string>
+    <string name="accent_sage">Vert sauge</string>
+    <string name="accent_ink">Bleu encre</string>
+    <string name="settings_offline_badge">100 % local · Aucun réseau · Aucun compte</string>
+
+    <!-- À propos -->
+    <string name="about_title">À propos</string>
+    <string name="about_version">Version 1.0</string>
+    <string name="about_description">Minuteur Pomodoro minimaliste inspiré d\'Obsidian, conçu pour la concentration profonde sans compte, sans pub et 100 % hors-ligne.</string>
+    <string name="about_contact_section">Contact développeur</string>
+    <string name="about_email_label">E-mail</string>
+    <string name="about_email_value">bienvenukalenga07@gmail.com</string>
+    <string name="about_phone_label">Téléphone</string>
+    <string name="about_phone_value">+243 83 244 12 50</string>
+    <string name="about_copied_toast">Copié dans le presse-papiers</string>
+    <string name="about_close">Fermer</string>
+
+    <!-- À quoi sert la méthode Pomodoro -->
+    <string name="pomodoro_why_action">La méthode ?</string>
+    <string name="pomodoro_why_row">À quoi sert vraiment la méthode Pomodoro ?</string>
+    <string name="pomodoro_why_title">À quoi sert vraiment la méthode Pomodoro ?</string>
+    <string name="pomodoro_why_subtitle">Bien plus qu\'un minuteur : un cadre mental contre la dispersion.</string>
+    <string name="pomodoro_why_procrastination_title">Briser la procrastination</string>
+    <string name="pomodoro_why_procrastination_body">S\'engager sur un bloc court (25 min) supprime la peur d\'une tâche énorme. Le plus dur est de démarrer : l\'élan fait le reste.</string>
+    <string name="pomodoro_why_focus_title">Protéger l\'attention</string>
+    <string name="pomodoro_why_focus_body">Chaque session isole une seule tâche dans une bulle sans interruptions ni multitâche, là où le cerveau travaille vraiment en profondeur.</string>
+    <string name="pomodoro_why_measure_title">Mesurer le temps réel</string>
+    <string name="pomodoro_why_measure_body">Compter en pomodoros transforme un temps flou en effort concret, pour mieux estimer vos prochains projets.</string>
+    <string name="pomodoro_why_fatigue_title">Prévenir la fatigue mentale</string>
+    <string name="pomodoro_why_fatigue_body">Les pauses courtes avant l\'épuisement rechargent la concentration et gardent l\'esprit lucide jusqu\'au soir.</string>
+    <string name="pomodoro_why_guilt_title">Se reposer sans culpabilité</string>
+    <string name="pomodoro_why_guilt_body">Quand le chrono passe en pause, votre repos est mérité : vous décrochez vraiment au lieu de culpabiliser.</string>
+    <string name="pomodoro_why_tip">Astuce : la durée (15, 25, 50 ou 90 min) est un outil, pas une règle figée — adaptez-la à votre énergie du moment.</string>
+    <string name="pomodoro_why_close">Compris</string>
+</resources>

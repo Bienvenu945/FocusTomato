@@ -1,0 +1,6 @@
+{
+  "name": "FocusTomato",
+  "description": "Minuteur Pomodoro minimaliste 100 % local inspiré d'Obsidian avec tâches, statistiques Canvas, widget Glance et service arrière-plan résilient.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

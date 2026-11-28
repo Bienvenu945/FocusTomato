@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_timer"
+        android:shortcutId="shortcut_start_25"
+        android:shortcutLongLabel="@string/shortcut_start_25_long"
+        android:shortcutShortLabel="@string/shortcut_start_25_short">
+        <intent
+            android:action="com.example.action.SHORTCUT_START_25"
+            android:targetClass="com.example.MainActivity"
+            android:targetPackage="com.aistudio.focustomato.k9mpxq" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_timer"
+        android:shortcutId="shortcut_break_5"
+        android:shortcutLongLabel="@string/shortcut_break_5_long"
+        android:shortcutShortLabel="@string/shortcut_break_5_short">
+        <intent
+            android:action="com.example.action.SHORTCUT_BREAK_5"
+            android:targetClass="com.example.MainActivity"
+            android:targetPackage="com.aistudio.focustomato.k9mpxq" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_timer"
+        android:shortcutId="shortcut_open_stats"
+        android:shortcutLongLabel="@string/shortcut_open_stats_long"
+        android:shortcutShortLabel="@string/shortcut_open_stats_short">
+        <intent
+            android:action="com.example.action.SHORTCUT_OPEN_STATS"
+            android:targetClass="com.example.MainActivity"
+            android:targetPackage="com.aistudio.focustomato.k9mpxq" />
+    </shortcut>
+</shortcuts>
